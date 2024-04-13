@@ -35,3 +35,9 @@ After that, to run the script execute the command
 | Custom GAT | 0.861              | 0.762           | 0.808          | 0.966                 | 
 
 You can find also the complete report of the project in this repository.
+
+### Publication
+
+The paper using this work was presented at **2024 IEEE 21st Consumer Communications & Networking Conference (CCNC)** held in Las Vagas on January 2024.
+
+
