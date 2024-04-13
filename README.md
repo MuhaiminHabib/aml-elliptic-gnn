@@ -1,20 +1,20 @@
 ## Anti-money Laundering on Elliptic Dataset with GNN
 
-The goal of this work is to tackle anti-money laundering problem trying to classifying efficiently illicit transactions and create a comparison between different architectures, in particular comparing different types of Graph Neural Networks (GNNs), to identify what are the key features and approaches that enable good performances in this given context.
+The goal of this work is to tackle anti-money laundering problem, trying to classify efficiently illicit transactions and create a comparison between different architectures, in particular comparing different types of Graph Neural Networks (GNNs), to identify what are the key features and approaches that enable good performances in this given context.
 
 ### Setup
 
-First of all you have to clone the repository with the standard command:
+First of all, you have to clone the repository with the standard command:
 
 `git clone https://github.com/simonemarasi/aml-elliptic-gnn`
 
-If you want only run the code note that it is also available a ready-to-run Google Colab version of the project at the following [link](https://colab.research.google.com/drive/145zhW2mehWVOJi3-wlEF4Y0evJOy_uDb?usp=sharing). The full code is inspectable cloning this repository.
+If you want only run the code note that it is also available a ready-to-run Google Colab version of the project at the following [link](https://colab.research.google.com/drive/145zhW2mehWVOJi3-wlEF4Y0evJOy_uDb?usp=sharing). The full code is inspectable, cloning this repository.
 
 #### Download the data
 
-You can download the dataset zipped from the following [link](https://www.4sync.com/web/directDownload/fQErng3L/5YfHxh7W.cc4f36f14c07d75ced4bf1fcfa1a0772). After done that make sure to extract the zip file into the `data` folder located at the root of the repository. However you can put the data also in other places, making sure to change the folder in the configuration file (`config.yaml`) accordingly.
+You can download the dataset zipped from the following [link]([https://www.4sync.com/web/directDownload/fQErng3L/5YfHxh7W.cc4f36f14c07d75ced4bf1fcfa1a0772](http://dl.dropboxusercontent.com/scl/fi/2j7nx8y3jbyypdm7r100f/dataset.zip?rlkey=veu69cngj0els6emgp549r06u&dl=0)). After done that make sure to extract the zip file into the `data` folder located at the root of the repository. However, you can put the data also in other places, making sure to change the folder in the configuration file (`config.yaml`) accordingly.
 
-In the configuration file it is possible also to modify some hyperparameters such as the number of epochs, the number of hidden units to use, the learning rate, etc.
+In the configuration file, it is possible also to modify some hyperparameters such as the number of epochs, the number of hidden units to use, the learning rate, etc.
 
 ### Run
 
